@@ -1,0 +1,16 @@
+project_name  = "frontend-cicd-demo"
+aws_region    = "eu-north-1"
+github_owner  = "YOUR_GITHUB_USERNAME_OR_ORG"
+github_repo   = "YOUR_REPOSITORY_NAME"
+github_branch = "main"
+
+# Keep true only if the account does not already have the GitHub OIDC provider.
+create_github_oidc_provider = true
+
+# If the provider already exists, use:
+# create_github_oidc_provider      = false
+# existing_github_oidc_provider_arn = "arn:aws:iam::123456789012:oidc-provider/token.actions.githubusercontent.com"
+
+# Optional: Terraform can create GitHub Actions repository variables too.
+# Requires: export GITHUB_TOKEN=<token with repository write access>
+manage_github_actions_variables = false
